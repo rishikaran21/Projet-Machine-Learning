@@ -1,0 +1,26 @@
+# Données
+data/
+*.parquet
+*.csv
+*.zip
+*.gz
+
+# Plots
+plots/
+
+# Conda / Python
+.conda/
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Modèles
+*.pkl
+*.pt
+*.pth
+*.h5
+
+# Divers
+.env
+.DS_Store
